@@ -14,7 +14,6 @@ var cmsData = {
   download: "/api/index_download.php",
   pre_download: "/api/index_pre_download.php",
   reserve: "/api/appoint_config.php",
-  pc_download: "https://www.cbjq.com/cbjq/sendcode/get_pc_downlink_setting",
 };
 
 if (
@@ -3021,7 +3020,7 @@ var app = new Vue({
     // 获取pc下载链接
     getPcDownload() {
       var _self = this;
-      var url = cmsData.list + "get_pc_downlink_setting";
+      var url = cmsData.list + "get_pc_downlink_setting.php";
       axios
         .get(url)
         .then(function (response) {

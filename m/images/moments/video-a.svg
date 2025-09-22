@@ -1,0 +1,9 @@
+<svg 
+ xmlns="http://www.w3.org/2000/svg"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ width="38.5px" height="38.5px">
+<path fill-rule="evenodd"  stroke="rgb(77, 77, 77)" stroke-width="1px" stroke-linecap="butt" stroke-linejoin="miter" fill="none"
+ d="M19.031,1.409 C28.679,1.409 36.500,9.230 36.500,18.878 C36.500,28.526 28.679,36.348 19.031,36.348 C9.383,36.348 1.562,28.526 1.562,18.878 C1.562,9.230 9.383,1.409 19.031,1.409 Z"/>
+<path fill-rule="evenodd"  fill="rgb(77, 77, 77)"
+ d="M30.679,18.884 L12.710,29.962 L12.710,7.806 L30.679,18.884 Z"/>
+</svg>

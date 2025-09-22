@@ -1,0 +1,13 @@
+<svg 
+ xmlns="http://www.w3.org/2000/svg"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ width="47px" height="63px">
+<path fill-rule="evenodd"  opacity="0.09" fill="rgb(0, 0, 0)"
+ d="M0.034,31.689 L43.659,6.392 L43.659,56.986 L0.034,31.689 Z"/>
+<path fill-rule="evenodd"  opacity="0.09" fill="rgb(0, 0, 0)"
+ d="M0.695,4.563 L5.984,4.563 L5.984,4.563 L5.984,62.866 L5.984,62.866 L0.695,62.866 L0.695,62.866 L0.695,4.563 L0.695,4.563 Z"/>
+<path fill-rule="evenodd"  fill="rgb(244, 244, 244)"
+ d="M3.034,27.689 L46.659,2.392 L46.659,52.986 L3.034,27.689 Z"/>
+<path fill-rule="evenodd"  fill="rgb(244, 244, 244)"
+ d="M3.695,0.563 L8.984,0.563 L8.984,0.563 L8.984,58.866 L8.984,58.866 L3.695,58.866 L3.695,58.866 L3.695,0.563 L3.695,0.563 Z"/>
+</svg>

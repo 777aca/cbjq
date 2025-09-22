@@ -1,0 +1,11 @@
+<svg 
+ xmlns="http://www.w3.org/2000/svg"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ width="19.5px" height="19.5px">
+<path fill-rule="evenodd"  fill="#ff9d4c"
+ d="M9.541,3.316 C12.973,3.316 15.755,6.084 15.755,9.500 C15.755,12.915 12.973,15.684 9.541,15.684 C6.109,15.684 3.327,12.915 3.327,9.500 C3.327,6.084 6.109,3.316 9.541,3.316 Z"/>
+<path fill-rule="evenodd"  stroke="#ff9d4c" stroke-width="1px" stroke-linecap="butt" stroke-linejoin="miter" fill="none"
+ d="M9.493,0.990 C14.189,0.990 17.996,4.800 17.996,9.500 C17.996,14.200 14.189,18.010 9.493,18.010 C4.797,18.010 0.990,14.200 0.990,9.500 C0.990,4.800 4.797,0.990 9.493,0.990 Z"/>
+<path fill="none" stroke="#ff9d4c" stroke-width="1px" stroke-linecap="butt" stroke-linejoin="miter"
+ d="M9.493,0.990 C14.189,0.990 17.996,4.800 17.996,9.500 C17.996,14.200 14.189,18.010 9.493,18.010 C4.797,18.010 0.990,14.200 0.990,9.500 C0.990,4.800 4.797,0.990 9.493,0.990 Z"/>
+</svg>

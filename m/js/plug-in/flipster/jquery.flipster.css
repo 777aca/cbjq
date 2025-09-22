@@ -1,0 +1,111 @@
+.flipster {
+    display: block;
+    margin: 0 auto;
+    width: 100%;
+    position: relative;
+}
+
+.flip-items {
+    overflow: hidden;
+}
+
+.flip-items,
+.flip-item {
+    display: block;
+    margin: 0 auto;
+    padding: 0;
+    list-style-type: none
+}
+
+.flip-items {
+    width: 100%;
+    -webkit-transform: translate3d(0, 0, 0);
+    -moz-transform: translate3d(0, 0, 0);
+    -o-transform: translate3d(0, 0, 0);
+    -ms-transform: translate3d(0, 0, 0);
+    transform: translate3d(0, 0, 0);
+    -webkit-transform-origin: 50% 50%;
+    -moz-transform-origin: 50% 50%;
+    -o-transform-origin: 50% 50%;
+    -ms-transform-origin: 50% 50%;
+    transform-origin: 50% 50%;
+    -webkit-backface-visibility: hidden;
+    -moz-backface-visibility: hidden;
+    backface-visibility: hidden;
+    -webkit-box-sizing: content-box;
+    -moz-box-sizing: content-box;
+    box-sizing: content-box
+}
+
+.flip-item {
+    position: absolute;
+    width: 100%;
+    z-index: 1;
+}
+
+.flip-past,
+.flip-future,
+.flip-next,
+.flip-prev {
+    cursor: pointer
+}
+
+.flipster-carousel .flip-items {
+    -webkit-perspective: 2000px;
+    -moz-perspective: 2000px;
+    perspective: 2000px
+}
+
+.flipster-carousel .flip-item {
+    -webkit-transform: translate3d(0, 0, 0);
+    -moz-transform: translate3d(0, 0, 0);
+    -o-transform: translate3d(0, 0, 0);
+    -ms-transform: translate3d(0, 0, 0);
+    transform: translate3d(0, 0, 0);
+    -webkit-transition: all 350ms ease-out;
+    -moz-transition: all 350ms ease-out;
+    -o-transition: all 350ms ease-out;
+    -ms-transition: all 350ms ease-out;
+    transition: all 350ms ease-out
+}
+
+.flipster-carousel .flip-past,
+.flipster-carousel .flip-future {
+    z-index: 1;
+    -webkit-transition-delay: 87.5ms;
+    -moz-transition-delay: 87.5ms;
+    -o-transition-delay: 87.5ms;
+    transition-delay: 87.5ms
+}
+
+.flipster-carousel .flip-future {
+    z-index: 2;
+}
+
+.flipster-carousel .flip-prev,
+.flipster-carousel .flip-next {
+    z-index: 2;
+    -webkit-transition-delay: 58.333333333333336ms;
+    -moz-transition-delay: 58.333333333333336ms;
+    -o-transition-delay: 58.333333333333336ms;
+    transition-delay: 58.333333333333336ms
+}
+
+.flipster-carousel .flip-next {
+    z-index: 3;
+}
+
+.flipster-carousel .flip-current {
+    z-index: 999;
+    -webkit-transition-delay: 58.333333333333336ms;
+    -moz-transition-delay: 58.333333333333336ms;
+    -o-transition-delay: 58.333333333333336ms;
+    transition-delay: 58.333333333333336ms
+}
+
+.flipster-carousel .flip-hidden {
+    -webkit-transition-delay: 116.66666666666667ms;
+    -moz-transition-delay: 116.66666666666667ms;
+    -o-transition-delay: 116.66666666666667ms;
+    transition-delay: 116.66666666666667ms
+}
