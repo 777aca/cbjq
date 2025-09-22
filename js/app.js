@@ -9,13 +9,11 @@ var pvTxt,
   wallpaperDetialsSwiper;
 //接口环境
 var cmsData = {
-  list: "/api.php?op=search_api&action=get_article_list",
-  detail:
-    "https://www.cbjq.com/api.php?op=search_api&action=get_article_detail",
-  download: "https://www.cbjq.com/api/config/tag/zt/index_download?filter=0",
-  pre_download:
-    "https://www.cbjq.com/api/config/tag/zt/index_pre_download?filter=0",
-  reserve: "https://www.cbjq.com/api/config/tag/zt/appoint_config?filter=0",
+  list: "/api/",
+  detail: "/api/api.php?op=search_api&action=get_article_detail",
+  download: "/api/index_download.php",
+  pre_download: "/api/index_pre_download.php",
+  reserve: "/api/appoint_config.php",
   pc_download: "https://www.cbjq.com/cbjq/sendcode/get_pc_downlink_setting",
 };
 
@@ -2541,10 +2539,7 @@ var app = new Vue({
     //DLC
     getDlcConfig() {
       var _self = this;
-      var url =
-        "https://" +
-        JY_api.geturl +
-        "/cbjq/sendcode/get_config?activity_id=dlc3.2";
+      var url = cmsData.list + "get_config3.2.php";
       axios
         .get(url)
         .then(function (response) {
@@ -2707,10 +2702,7 @@ var app = new Vue({
     //DLC3
     getDlc3Config() {
       var _self = this;
-      var url =
-        "https://" +
-        JY_api.geturl +
-        "/cbjq/sendcode/get_config?activity_id=dlc3.1";
+      var url = cmsData.list + "get_config3.1.php";
       axios
         .get(url)
         .then(function (response) {
@@ -2876,7 +2868,7 @@ var app = new Vue({
     //首屏视频
     getHomeVideo() {
       var _self = this;
-      var url = cmsData.list + "&catid=7116&moreinfo=1";
+      var url = cmsData.list + "home.php";
       axios
         .get(url)
         .then(function (response) {
@@ -2913,7 +2905,7 @@ var app = new Vue({
       var _self = this;
       var url = cmsData.download;
       axios
-        .post(url)
+        .get(url)
         .then(function (response) {
           //处理后台返回的数据。
           var data = response.data;
@@ -3029,10 +3021,9 @@ var app = new Vue({
     // 获取pc下载链接
     getPcDownload() {
       var _self = this;
-      var url =
-        "https://" + JY_api.geturl + "/cbjq/sendcode/get_pc_downlink_setting";
+      var url = cmsData.list + "get_pc_downlink_setting";
       axios
-        .post(url)
+        .get(url)
         .then(function (response) {
           var data = response.data;
 
@@ -3085,7 +3076,7 @@ var app = new Vue({
       var _self = this;
       var url = cmsData.pre_download;
       axios
-        .post(url)
+        .get(url)
         .then(function (response) {
           //处理后台返回的数据。
           var data = response.data;
@@ -3129,7 +3120,7 @@ var app = new Vue({
       var _self = this;
       var url = cmsData.reserve;
       axios
-        .post(url)
+        .get(url)
         .then(function (response) {
           //处理后台返回的数据。
           var data = response.data;
@@ -3151,8 +3142,7 @@ var app = new Vue({
     //新闻banner
     getAdBan() {
       var _self = this;
-      var url =
-        cmsData.list + "&catid=7117&page=1&num=4&order_by=inputtime&moreinfo=1";
+      var url = cmsData.list + "activityList.php";
       axios
         .get(url)
         .then(function (response) {
@@ -3171,13 +3161,7 @@ var app = new Vue({
     //获取公告
     getNoticeList() {
       var _self = this;
-      var url =
-        cmsData.list +
-        "&catid=7130&page=" +
-        _self.page.pagenum +
-        "&num=" +
-        _self.page.pagesize +
-        "&order_by=inputtime";
+      var url = cmsData.list + "notice.php";
       axios
         .get(url)
         .then(function (response) {
@@ -3199,13 +3183,7 @@ var app = new Vue({
     //获取活动
     getActivityList() {
       var _self = this;
-      var url =
-        cmsData.list +
-        "&catid=7131&page=" +
-        _self.page.pagenum +
-        "&num=" +
-        _self.page.pagesize +
-        "&order_by=inputtime";
+      var url = cmsData.list + "activityList.php";
       axios
         .get(url)
         .then(function (response) {
@@ -3227,13 +3205,7 @@ var app = new Vue({
     //获取新闻
     getNewsList() {
       var _self = this;
-      var url =
-        cmsData.list +
-        "&catid=7132&page=" +
-        _self.page.pagenum +
-        "&num=" +
-        _self.page.pagesize +
-        "&order_by=inputtime";
+      var url = cmsData.list + "news.php";
       axios
         .get(url)
         .then(function (response) {
@@ -3283,7 +3255,7 @@ var app = new Vue({
     //获取游戏特色
     getGameFeature() {
       var _self = this;
-      var url = cmsData.list + "&catid=7123&moreinfo=1";
+      var url = cmsData.list + "feature.php";
       axios
         .get(url)
         .then(function (response) {
@@ -3305,14 +3277,9 @@ var app = new Vue({
     //获取预约人数
     getBookNumber() {
       var _self = this;
-      var url =
-        "https://" +
-        JY_api.geturl +
-        "/p/" +
-        JY_api.pid +
-        "/phone_subscribe/get_total";
+      var url = cmsData.list + "bookNumber.php";
       axios
-        .post(url)
+        .get(url)
         .then(function (response) {
           //处理后台返回的数据。
           var data = response.data;
@@ -3329,8 +3296,7 @@ var app = new Vue({
     //获取预约奖励
     getRewardsList() {
       var _self = this;
-      var url =
-        cmsData.list + "&catid=7125&page=1&num=4&order_by=inputtime&moreinfo=1";
+      var url = cmsData.list + "rewardsList.php";
       axios
         .get(url)
         .then(function (response) {
@@ -3386,7 +3352,7 @@ var app = new Vue({
     //获取队员介绍
     getPlayerList() {
       var _self = this;
-      var url = cmsData.list + "&catid=7124&moreinfo=1";
+      var url = cmsData.list + "teamList.php";
       axios
         .get(url)
         .then(function (response) {
@@ -3409,7 +3375,7 @@ var app = new Vue({
     //获取壁纸列表
     getWallpaperList() {
       var _self = this;
-      var url = cmsData.list + "&catid=7121" + "&num=99";
+      var url = cmsData.list + "wallpaper.php";
       axios
         .get(url)
         .then(function (response) {
@@ -3428,7 +3394,7 @@ var app = new Vue({
     //获取漫画列表
     getCartoonList() {
       var _self = this;
-      var url = cmsData.list + "&catid=7120&moreinfo=1";
+      var url = cmsData.list + "cartoon.php";
       axios
         .get(url)
         .then(function (response) {
@@ -3447,7 +3413,7 @@ var app = new Vue({
     //获取PV
     getPVList() {
       var _self = this;
-      var url = cmsData.list + "&catid=7119&moreinfo=1";
+      var url = cmsData.list + "pv.php";
       axios
         .get(url)
         .then(function (response) {
@@ -3466,7 +3432,7 @@ var app = new Vue({
     //获取音乐
     getMusic() {
       var _self = this;
-      var url = cmsData.list + "&catid=7122";
+      var url = cmsData.list + "music.php";
       axios
         .get(url)
         .then(function (response) {

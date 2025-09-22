@@ -1,0 +1,1180 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <base href="/">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1,user-scalable=no">
+    <meta http-equiv="Expires" content="3600">
+    <meta http-equiv="Cache-Control" content="public, must-revalidate" />
+    <meta http-equiv="Pragma" content="public">
+    <meta content="telephone=no" name="format-detection" />
+    <link rel="shortcut icon" href="favicon.ico" />
+    <title>《尘白禁区》官方网站 - 轻科幻3D第三人称射击游戏</title>
+    <meta name="keywords" content="尘白禁区,尘白禁区官网,尘白禁区预约,尘白禁区手游,尘白,Project Snow,二次元射击,3D射击手游,第三人称射击,射击游戏,ProjectSnow,Project-Snow,Project_Snow,Project Snow预约,Project Snow官网版,Project Snow手游">
+    <meta name="description" content="《尘白禁区》是一款轻科幻题材的3D第三人称射击游戏。玩家将作为分析员加入海姆达尔部队，与其他成员一同对抗神秘的人形生物“泰坦”。在此过程中，人类社会在泰坦降临后产生的种种撕裂，以及被刻意隐藏的那些真相，都将被逐渐揭开……">
+    <script src="js/vue.js"></script>
+    <script>
+        paceOptions = {
+            restartOnPushState: false,
+            restartOnRequestAfter: false
+        };
+    </script>
+    <script src="js/pace.min.js"></script>
+    <script src="js/data/axios.min.js"></script>
+    <script>
+        //判断访问终端
+        const queryUrl = window.location.href;
+        if (!(queryUrl.indexOf("local.xoyo.com") > -1 || queryUrl.indexOf("localhost") > -1)) {
+            if (!(queryUrl.indexOf("test-zt.xoyo.com") > -1)) {
+                if (queryUrl.indexOf("2023") > -1) {
+                    var websiteUrl = 'https://www.cbjq.com/p/zt/2023/04/13/index/'
+                } else {
+                    var websiteUrl = 'https://www.cbjq.com/'
+                }
+            } else {
+                var websiteUrl = 'https://test-zt.xoyo.com/www.cbjq.com/p/zt/2023/04/13/index/'
+            }
+            if (queryUrl.indexOf('?') > -1) {
+                const queryString = queryUrl.substring(queryUrl.indexOf('?'));
+                var goUrl = websiteUrl + queryString
+            } else {
+                var goUrl = websiteUrl
+            }
+
+            var browser = {
+                versions: function() {
+                    var u = navigator.userAgent,
+                        app = navigator.appVersion;
+                    return {
+                        trident: u.indexOf('Trident') > -1, //IE内核
+                        presto: u.indexOf('Presto') > -1, //opera内核
+                        webKit: u.indexOf('AppleWebKit') > -1, //苹果、谷歌内核
+                        gecko: u.indexOf('Gecko') > -1 && u.indexOf('KHTML') == -1, //火狐内核
+                        mobile: !!u.match(/AppleWebKit.*Mobile.*/), //是否为移动终端
+                        ios: !!u.match(/\(i[^;]+;( U;)? CPU.+Mac OS X/), //ios终端
+                        android: u.indexOf('Android') > -1 || u.indexOf('Linux') > -1, //android终端或者uc浏览器
+                        iPhone: u.indexOf('iPhone') > -1, //是否为iPhone或者QQHD浏览器
+                        iPad: u.indexOf('iPad') > -1, //是否iPad
+                        webApp: u.indexOf('Safari') == -1, //是否web应该程序，没有头部与底部
+                        weixin: u.indexOf('MicroMessenger') > -1, //是否微信 （2015-01-22新增）
+                        qq: u.match(/\sQQ/i) == " qq" //是否QQ
+                    };
+                }(),
+                language: (navigator.browserLanguage || navigator.language).toLowerCase()
+            }
+            if (!browser.versions.mobile && !browser.versions.android && !browser.versions.ios) {
+                window.location.href = goUrl
+            }
+        }
+        //禁止Safari浏览器缩放
+        var userAgent = navigator.userAgent;
+        if (userAgent.indexOf("Safari") > -1) {
+            document.addEventListener('gesturestart', function(event) {
+                event.preventDefault()
+            })
+        }
+    </script>
+    <script src="//zhcdn01.xoyo.com/xassets/lib/shim/xfe/xfe-shim.min.js"></script>
+    <script src="//zhcdn01.xoyo.com/xassets/lib/es6-promise/stable/es6-promise.auto.min.js"></script>
+    <script src="//zhcdn01.xoyo.com/xassets/lib/captcha-handler/0.0.x/captcha-handler.min.js"></script>
+    <script src="//zhcdn01.xoyo.com/xassets/lib/st-report-sdk/0.2.x/st-report-sdk.min.js"></script>
+    <script>
+        // 如果 config 不进行设置或者为 undefined, 则当前网页将自动根据内置列表分类进行上报, 可直接使用 window.StReportSdk.autoTrack(); 即可.
+        var config = {
+            projectIdentifier: 'tgame',
+            eventGroup: 'tgame_publictest_mo_20230515',
+            eventTags: ['tgame', 'gw', 'mo'],
+            apiAddress: '//st.xoyo.com/report/web'
+        };
+        window.StReportSdk.autoTrack(config);
+    </script>
+    <script src="js/data/tracker.js"></script>
+    <link rel="stylesheet" type="text/css" href="js/plug-in/swiper/8.4.7/swiper-bundle.min.css" />
+    <script src="js/plug-in/swiper/8.4.7/swiper-bundle.js"></script>
+    <script src="js/plug-in/flipster/jquery.flipster-handler.js"></script>
+    <script src="js/plug-in/clipboard.min.js"></script>
+    <link rel="stylesheet" type="text/css" href="css/m-css_whir.css" />
+</head>
+
+<body>
+    <img src="images/loading-img.jpg" style="position: fixed; visibility: hidden;">
+    <img src="images/loading-opacity.png" style="position: fixed; visibility: hidden;">
+    <img src="images/loading-opacity2.png" style="position: fixed; visibility: hidden;">
+    <!-- loading -->
+    <div class="loading">
+        <div class="kuang"><i></i><i></i></div>
+        <div class="bar">
+            <aside class="circle">
+                <svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 196 196" preserveAspectRatio="none">
+          <circle cx="98" class="underline" cy="98" r="96" fill="none"></circle>
+          <circle cx="98" cy="98" r="96" id="progress" fill="none"></circle>
+        </svg>
+                <i></i><i></i>
+                <div class="mid">
+                    <div class="span-inner">
+                        <div><span></span><span></span><span></span></div>
+                    </div>
+                </div>
+            </aside>
+            <span class="num" id="progress-text">0%</span>
+        </div>
+        <div class="cood"><i class="i-1">
+        <div class="before"></div>
+      </i><i class="i-2">
+        <div class="before"></div>
+      </i>
+            <aside><span id="cood-num">0</span></aside>
+        </div>
+        <div class="line">
+            <aside class="l"><i></i><i></i><span></span></aside>
+            <aside class="r"><i></i><i></i><span></span></aside>
+        </div>
+        <div class="opacity"></div>
+        <div class="pic-opacity"></div>
+        <figure class="Ispic load-pic"></figure>
+    </div>
+    <!-- loading end-->
+    <div id="App">
+        <div class="scroll-tips"><span class="ff-csb">scroll</span></div>
+        <!-- menu -->
+        <span class="menu-icon" :class="{'show':menuShow}" @click="getMenuShow"><i></i><i></i><i></i></span>
+        <menu :class="{'show':menuShow}">
+            <div class="wrap">
+                <ul class="ul">
+                    <li v-for="item,index in menu" :key="index" :class="{'on':menuActiveIndex==index}"><a @click="getSwiper(index)"><span class="welt"></span><span class="tit">{{item.name}}</span></a>
+                    </li>
+                    <ol>
+                        <div class="share">
+                            <a :href="commonInfo.bilibili" target="_blank" class="bili"></a>
+                            <a :href="commonInfo.taptap" target="_blank" class="tap"></a>
+                            <a :href="commonInfo.qq" target="_blank" class="qq"></a>
+                            <a :href="commonInfo.weibo" target="_blank" class="wb"></a>
+                        </div>
+                    </ol>
+                </ul>
+            </div>
+            <div class="layer" @click="getMenuShow"></div>
+        </menu>
+        <!-- menu end-->
+        <!-- main body -->
+        <section id="main_body">
+            <section class="swiper swiper-container main_swiper">
+                <section class="swiper-wrapper">
+                    <section class="swiper-slide main_boxs" data-hash="Gate" id="HOME">
+                        <div class="logo"></div>
+                        <div class="home-welt"></div>
+                        <div class="spina-js"></div>
+                        <div class="agetips_text">为维护未成年人健康上网环境，本游戏暂不支持 <br> 实名认证18岁以下的用户注册</div>
+                        <div class="agetips" @click="openAge"></div>
+                        <div class="home-btn">
+                            <div v-if="isDownloadOpen">
+                                <a class="btn-booking" :href="downloadUrl.android" v-if="deviceDownload.android" onclick="tracker.click_download_now('android')" target="_blank">立即下载</a>
+                                <a class="btn-booking" :href="downloadUrl.ios" v-if="deviceDownload.ios" onclick="tracker.click_download_now('ios')" target="_blank">立即下载</a>
+                                <div class="download-btn">
+                                    <a class="go-download b" @click="PCdownloadAnd">
+                                        <picture><img src="images/download/icon.png" class="icon"></picture><span>PC下载</span>
+                                    </a>
+                                    <a class="go-download tlink" @click="goTapWlink('tap')">
+                                        <picture><img src="images/download/icon.png" class="icon"></picture><span>TapTap下载</span>
+                                    </a>
+                                </div>
+                            </div>
+                            <div v-if="isPreDownloadOpen">
+                                <a class="btn-booking" :href="preDownloadUrl.andriod" v-if="deviceDownload.android" onclick="tracker.click_predownload('android')" target="_blank">立即预下载</a>
+                                <a class="btn-booking" :href="preDownloadUrl.appstore" v-if="deviceDownload.ios" onclick="tracker.click_predownload('ios')" target="_blank">立即预下载</a>
+                                <div class="download-btn">
+                                    <a class="go-download b" @click="prePCdownloadAnd">
+                                        <picture><img src="images/download/icon.png" class="icon"></picture><span>PC预下载</span>
+                                    </a>
+                                    <a class="go-download tlink" @click="goTapWlink('pretap')">
+                                        <picture><img src="images/download/icon.png" class="icon"></picture><span>TapTap预下载</span>
+                                    </a>
+                                </div>
+                            </div>
+                            <div v-if="!isDownloadOpen&&!isPreDownloadOpen">
+                                <div class="booking-num">
+                                    <aside>已有<span>{{formatThousand(bookingNumber)}}</span>人加入</aside>
+                                </div>
+                                <a class="btn-booking" @click="openBooking">立即预约</a>
+                                <div class="download-btn" v-if="isReserveOpen">
+                                    <a class="go-download" :href="reserveUrl.taptap" target="_blank" @click="trackerTapTap">
+                                        <picture><img src="images/download/TapTap.png" class="icon-tap"></picture><span>Tap
+                      Tap<br>预约</span>
+                                    </a>
+                                    <a class="go-download" :href="reserveUrl.appstore" target="_blank" @click="trackerAppStore">
+                                        <picture><img src="images/download/iphone.svg" class="icon-ios"></picture><span>App
+                      Store<br>预约</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="home-play">
+                            <i class="icon" @click="openVideoShow(commonInfo.indexVideo,'home')"></i>
+                        </div>
+                        <!-- cdk-->
+                        <div class="btn-cdk" v-if="gift.isOpen" @click="openCDK('零区大门')" data-cursor="change"></div>
+                        <!-- cdk end-->
+                        <div class="dlc-enter">
+                            <!-- dlc3 Fab跳转-->
+                            <a href="https://www.cbjq.com/p/zt/2025/09/10/fab/index.html?utm_source=gw#/" target="_blank" class="btn-dlcfab"></a>
+                            <!-- dlc3 end-->
+                            <!-- dlc4 Fab跳转-->
+                            <!-- <a href="" class="btn-dlc4fab" v-if="dlc4fab" target="_blank"></a> -->
+                            <!-- dlc4 end-->
+                            <!-- dlc3-->
+                            <a class="btn-dlc3" @click="openDLC3" data-cursor="change" v-if="dlc3.isOpen"></a>
+                            <!-- dlc3 end-->
+                            <!-- dlc-->
+                            <a class="btn-dlc" @click="openDLC" data-cursor="change" v-if="dlc.isOpen"></a>
+                            <!-- dlc end-->
+                        </div>
+                    </section>
+                    <!-- <section class="swiper-slide main_boxs" data-hash="Pre-Registration" id="BOOKING">
+            <div class="section-title"><span class="cn">预约奖励</span>
+              <aside><span class="en">YGGDRASIL</span><span class="num ff-sb"><i></i>2</span></aside>
+            </div>
+            <div class="btn-cdk" v-if="gift.isOpen" @click="openCDK('预约奖励')" data-cursor="change"></div>
+            <div class="wrap" id="ani-show">
+              <div :class="'plate-'+(index+1)" v-for="item,index in rewardsList" :key="index">
+                <div class="outside">
+                  <div class="complete" v-if="bookingNumber>=item.count"></div>
+                  <div class="pic">
+                    <img :src="item.image" class="load-pic block">
+                  </div>
+                  <div class="inner">
+                    <div class="txt">
+                      <span class="num" v-if="item.number">{{item.number}}</span>
+                      <div class="name">
+                        <aside>· {{item.name}} ·</aside>
+                      </div>
+                      <aside class="count"><span>预约人数</span><b class="ff-bf2">{{formatThousand(item.count)}}</b>
+                    </div>
+                    </aside>
+                  </div>
+                </div>
+              </div>
+              <div class="kuang-1"></div>
+              <div class="kuang-2"></div>
+              <dl class="line">
+                <dd v-for="item,index in rewardsList" :key="index" :class="{'on':bookingNumber>=item.count}">
+                  <aside class="arrow"><span></span><span></span></aside>
+                </dd>
+              </dl>
+              <div class="welt">
+                <i :class="'w'+index" v-for="item,index in 4" :key="index">
+                  <div v-if="index==0" class="bn">
+                    <aside>已有<span class="ff-csb">{{formatThousand(bookingNumber)}}</span>人预约</aside>
+                    <div class="bg"></div>
+                    <div class="line"></div>
+                  </div>
+                </i>
+              </div>
+            </div>
+            <div class="wrap wrap-projection  ANI">
+              <div :class="'plate-'+(index+1)" v-for="item,index in rewardsList" :key="index">
+                <div class="outside">
+                </div>
+              </div>
+              <div class="kuang-1"></div>
+              <div class="kuang-2"></div>
+              <dl class="line">
+                <dd v-for="item,index in rewardsList" :key="index" :class="{'on':bookingNumber>=item.count}">
+                  <aside class="arrow"><span></span><span></span></aside>
+                </dd>
+              </dl>
+              <div class="welt">
+                <i :class="'w'+index" v-for="item,index in 4" :key="index"></i>
+              </div>
+            </div>
+          </section> -->
+                    <section class="swiper-slide main_boxs" data-hash="Characters" id="CHARACTERS">
+                        <div class="section-title"><span class="cn">队员介绍</span>
+                            <aside><span class="en">YGGDRASIL</span><span class="num ff-sb"><i></i>2</span></aside>
+                        </div>
+                        <!-- cdk-->
+                        <div class="btn-cdk" v-if="gift.isOpen" @click="openCDK('队员介绍')" data-cursor="change"></div>
+                        <!-- cdk end-->
+                        <div class="team-swiper">
+                            <div class="team-btnprev"></div>
+                            <div class="team-btnnext"></div>
+                            <div class="team-btnprev_last"></div>
+                            <div class="team-btnnext_last"></div>
+                            <div class="teamSwiper swiper swiper-container">
+                                <div class="swiper-wrapper">
+                                    <div class="swiper-slide" v-for="item,index in teamList" :key="index" :data-kinds="item.title"></div>
+                                </div>
+                            </div>
+                            <div id="teamPicSwiper" class="active"></div>
+                        </div>
+                        <div class="team-desc">
+                            <div class="main show">
+
+                                <div class="item-change">
+                                    <div class="item-c item-show">
+                                        <figure class="arms">
+                                            <aside v-if="teamMain.role_weapon_name">{{teamMain.role_weapon_name}}</aside>
+                                            <img :src="teamMain.role_weapon" class="load-pic" v-if="teamMain.role_weapon">
+                                        </figure>
+                                        <div class="audio-player">
+                                            <div class="tit-cn">{{teamMain.title}}</div>
+                                            <div class="btn" id="play-btn-a">
+                                                <div class="play-btn">
+                                                    <a class="play" @click="playAudio('index-audio-a',teamMain.title,'play-btn-a','audio-currenttime-a')"></a>
+                                                    <a class="pause" @click="pauseAudio('index-audio-a','play-btn-a','audio-currenttime-a')"></a>
+                                                    <div class="waves"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                                                </div>
+                                            </div>
+                                            <time class="current-time" id="audio-currenttime-a">0:00</time>
+                                        </div>
+                                        <div class="tit-en ff-csb">{{teamMain.first_name}}</div>
+                                        <div id="music-icon-a"><audio id="index-audio-a" :src="teamMain.role_voice_link" preload="none"></audio></div>
+                                        <div class="soglan"><span>Yggdrasil</span></div>
+                                        <article class="con" v-html="teamMain.content"></article>
+                                    </div>
+                                    <div class="item-c">
+                                        <figure class="arms">
+
+
+                                            <aside v-if="teamMain.role_weapon_name">{{teamMain.role_weapon_name_2==''?teamMain.role_weapon_name:teamMain.role_weapon_name_2}}</aside>
+                                            <img :src="teamMain.role_weapon_2==''?teamMain.role_weapon:teamMain.role_weapon_2" class="load-pic" v-if="teamMain.role_weapon">
+                                        </figure>
+                                        <div class="audio-player">
+                                            <div class="tit-cn">{{teamMain.title_2}}</div>
+                                            <div class="btn" id="play-btn-b">
+                                                <div class="play-btn">
+                                                    <a class="play" @click="playAudio('index-audio-b',teamMain.title_2,'play-btn-b','audio-currenttime-b')"></a>
+                                                    <a class="pause" @click="pauseAudio('index-audio-b','play-btn-b','audio-currenttime-b')"></a>
+                                                    <div class="waves"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                                                </div>
+                                            </div>
+                                            <time class="current-time" id="audio-currenttime-b">0:00</time>
+                                        </div>
+                                        <div class="tit-en ff-csb">{{teamMain.first_name2}}</div>
+                                        <div id="music-icon-b"><audio id="index-audio-b" :src="teamMain.role_voice" preload="none"></audio>
+                                        </div>
+                                        <div class="soglan"><span>Yggdrasil</span></div>
+                                        <article class="con" v-html="teamMain.content_2"></article>
+                                    </div>
+                                </div>
+                            </div>
+                            <canvas id="arms-waves"></canvas>
+                            <div class="team-controls">
+                                <span class="cur ff-sb">1</span> <span class="total ff-sb">{{teamList.length}}</span>
+                                <div class="team-page">
+                                    <div class="ban-dots">
+                                        <aside></aside>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <section class="swiper-slide main_boxs" data-hash="Features" id="FEATURES">
+                        <div class="section-title"><span class="cn">游戏特色</span>
+                            <aside><span class="en">YGGDRASIL</span><span class="num ff-sb"><i></i>3</span></aside>
+                        </div>
+                        <!-- cdk-->
+                        <div class="btn-cdk" v-if="gift.isOpen" @click="openCDK('游戏特色')" data-cursor="change"></div>
+                        <!-- cdk end-->
+                        <div class="main">
+                            <div class="feature-flipster">
+                                <div class="opacity"></div>
+                                <div class="feature-controls">
+                                    <span class="cur ff-sb"></span>
+                                    <b class="welt">page</b>
+                                    <div class="feature-page">
+                                        <div class="ban-dots">
+                                            <aside><span v-for="item,index in feature.list.length"></span></aside>
+                                        </div>
+                                        <div class="line"></div>
+                                    </div>
+                                </div>
+                                <ul class="ul">
+                                    <li :data-flip-category="index" :id="'flip-category'+index" v-for="item,index in feature.list" :data-kinds="item.title">
+                                        <div class="pic">
+                                            <i class="k"></i>
+                                            <img :src="item.mobile_thumb" :alt="item.title" class="load-pic">
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </section>
+                    <section class="swiper-slide main_boxs" data-hash="Moments" id="MOMENTS">
+                        <div class="section-title"><span class="cn">光影记录</span>
+                            <aside><span class="en">YGGDRASIL</span><span class="num ff-sb"><i></i>4</span></aside>
+                        </div>
+                        <!-- cdk-->
+                        <div class="btn-cdk" v-if="gift.isOpen" @click="openCDK('光影记录')" data-cursor="change"></div>
+                        <!-- cdk end-->
+                        <div class="moments-plate">
+                            <div class="items">
+                                <div class="title">
+                                    <div class="cn">· 壁纸 ·</div>
+                                    <div class="en ff-csb">wallpaper</div>
+                                </div>
+                                <div class="item-box" @click="openPopUp('wallpaper')">
+                                    <div class="pic">
+                                        <img src="images/moments/01.png" class="load-pic block">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="items">
+                                <div class="title">
+                                    <div class="cn">· 音乐 ·</div>
+                                    <div class="en ff-csb">music</div>
+                                </div>
+                                <div class="item-box" @click="openPopUp('music')">
+                                    <div class="pic">
+                                        <img src="images/moments/02.png" class="load-pic  block">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="items">
+                                <div class="title">
+                                    <div class="cn">· 漫画 ·</div>
+                                    <div class="en ff-csb">cartoon</div>
+                                </div>
+                                <div class="item-box" @click="openPopUp('cartoon')">
+                                    <div class="pic">
+                                        <img src="images/moments/03.png" class="load-pic  block">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="items">
+                                <div class="title">
+                                    <div class="cn">· PV ·</div>
+                                    <div class="en ff-csb">Promotion Video</div>
+                                </div>
+                                <div class="item-box" @click="openPopUp('pv')">
+                                    <div class="pic">
+                                        <img src="images/moments/04.png" class="load-pic  block">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="welt"><i :class="'w'+index" v-for="item,index in 4"></i></div>
+                        </div>
+                        <div class="mid"></div>
+                    </section>
+                    <section class="swiper-slide main_boxs" data-hash="News" id="NEWS">
+                        <div class="section-title"><span class="cn">官方情报</span>
+                            <aside><span class="en">YGGDRASIL</span><span class="num ff-sb"><i></i>5</span></aside>
+                        </div>
+                        <div class="news-banner">
+                            <div class="pages ff-csb"><i></i><em><span class="s-1">PAGE</span><span
+                    class="cur  ff-sb ">{{adBanCur}}</span><span>/</span><span
+                    class="total ff-sb">{{adBan.length}}</span></em></div>
+                            <div class="swiper swiper-container swiper-no-swiping">
+                                <div class="swiper-wrapper">
+                                    <figure class="swiper-slide pic" v-for="item,index in adBan" :key="index">
+                                        <picture onclick="tracker.click_newsbanner($(this).data('kinds'));" :data-kinds="item.title">
+                                            <a class="page_link" :href="item.page_link" target="_blank" v-if="item.page_link"></a>
+                                            <a class="news_link" :data-id="item.id" :data-title="item.title" :data-catid="item.catid" :data-articleid="item.article_id" v-if="item.article_id"></a>
+                                            <a class="video_link" :data-link="item.video_link" v-if="item.video_link"></a>
+                                            <img :src="item.thumb" :alt="item.title" class="block load-pic">
+                                        </picture>
+                                    </figure>
+                                </div>
+                            </div>
+                            <div class="pages-dots"></div>
+                        </div>
+                        <div class="news-label">
+                            <ul class="ul">
+                                <li @click="changData(0)" :class="{'on':categoryNum==0}">最新<span class="ff-csb">New</span></li>
+                                <li @click="changData(1)" :class="{'on':categoryNum==1}">新闻<span class="ff-csb">News</span></li>
+                                <li @click="changData(2)" :class="{'on':categoryNum==2}">公告<span class="ff-csb">Notice</span></li>
+                                <li @click="changData(3)" :class="{'on':categoryNum==3}">活动<span class="ff-csb">EVENTS</span></li>
+                            </ul>
+                        </div>
+                        <div class="news-list">
+                            <div class="no-data" v-if="newsList.length==0">
+                                暂无内容，敬请期待
+                            </div>
+                            <ul class="ul" v-else>
+                                <li v-for="item,index in newsList" :key="index" v-if="index<=3" :style="{'--x':((index+1)*0.1)+'s'}">
+                                    <a @click="openNews(item.id,item.catid,item.title)" class="ytable fixed">
+                                        <div class="cell-mid date">
+                                            <time class="ff-csb">
+                        <span class="s-1">{{formatMonth(item.inputtime)}}</span>
+                        <span class="s-2 ff-sb">{{formatDate(item.inputtime)}}</span>
+                        <span class="s-1">{{formatFullYear(item.inputtime)}}</span>
+                      </time>
+                                        </div>
+                                        <div class="cell-mid">
+                                            <div class="txt">
+                                                <h3 class="dots-1">{{item.title}}</h3>
+                                                <p class="dot">{{item.description}}</p>
+                                                <span class="more"><span v-if="categoryNum==0">{{item.category}}</span><span v-if="categoryNum==1">新闻</span><span v-if="categoryNum==2">公告</span><span v-if="categoryNum==3">活动</span></span>
+                                            </div>
+                                        </div>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="news-more"><a @click="openPopUp('listShow')" class="ff-csb">more<i></i></a></div>
+                    </section>
+                    <section class="swiper-slide main_boxs" data-hash="Footer" id="Footer">
+                        <div class="inner">
+                            <div class="line"></div>
+                            <div class="welt-1"></div>
+                            <div class="welt-2"></div>
+                            <nav>
+                                <div><a href="https://help.xoyo.com/agreement?name=kingsoft-network-game-agreement" target="_blank">用户协议</a><a href="https://www.cbjq.com/show-7126-8-1.html" target="_blank">隐私政策</a><a href="https://customer-support.xoyo.com/cbjq/zh-CN/index"
+                                        target="_blank">客户服务</a></div>
+                                <div><a href="https://www.cbjq.com/show-7126-5-1.html" target="_blank">个人信息收集</a><a href="https://www.cbjq.com/show-7126-6-1.html" target="_blank">儿童隐私政策</a></div>
+                            </nav>
+                            <div class="copyright">
+                                <ul class="ul">
+                                    <ol>
+                                        <aside>增值电信业务经营许可证 琼B2-20210572</aside>
+                                    </ol>
+                                    <li><a class="underline" href="https://beian.miit.gov.cn/#/Integrated/index" target="_blank">琼ICP备2021004338号-4</a></li>
+                                    <li><a class="underline" href="https://www.nppa.gov.cn/bsfw/jggs/cxjg/index.html?mc=%E5%B0%98%E7%99%BD%E7%A6%81%E5%8C%BA&cbdw=&yydw=&wh=undefined&description=" target="_blank">审批文号: 国新出审[2022]1737号 ISBN 978-7-498-09913-6</a></li>
+                                    <li><a class="underline" href="https://www.beian.gov.cn/portal/registerSystemInfo?recordcode=46902302000767" target="_blank">琼公网安备 46902302000767号</a></li>
+                                    <li><a href="https://www.12377.cn/" target="_blank">违法和不良信息举报中心</a></li>
+                                    <li><a href="https://help.xoyo.com/agreement?name=anti-addiction-self-discipline-convention" target="_blank">网络游戏行业防沉迷自律公约</a></li>
+                                </ul>
+                                <div class="records">
+                                    <p>© 2021 西山居版权所有 | {{company}}
+                                        <span v-if="isShowFooterAdd">联系电话：02885335577 地址：中国（四川）自由贸易试验区成都高新区万象南路 669 号佳辰国际中心B座12层15号</span>
+                                    </p>
+                                    <p class="tips">健康游戏忠告：抵制不良游戏，拒绝盗版游戏。注意自我保护，谨防受骗上当。<br> 适度游戏益脑，沉迷游戏伤身。合理安排时间，享受健康生活。
+                                    </p>
+                                </div>
+                                <div class="tips16" @click="openAge"><img src="images/16add.png" class="block load-pic"></div>
+                                <div class="logo"><img src="images/footer-logo.png" class="load-pic"></div>
+                            </div>
+                        </div>
+                    </section>
+                </section>
+            </section>
+        </section>
+        <!-- main body  end-->
+        <!-- alert提示 -->
+        <div class="alert-tip-popup" :class="{show:popUp.alertTips}">
+            <div class="txt">
+                <div class="tips">{{booking.message}}</div>
+            </div>
+            <a @click="popUp.alertTips=false" class="btn"><span>确定</span></a>
+        </div>
+        <!-- alert提示 END-->
+        <!-- 启程赠礼 -->
+        <div class="popUp-CDK" :class="{show:popUp.cdk}" id="CDK">
+            <div class="tree"></div>
+            <div class="inner">
+                <div class="js-td-card">
+                    <div class="logo-welt"></div>
+                    <a class="close" @click="closeCDK"></a>
+                    <div class="top">
+                        <div class="title">
+                            <aside class="cn">下载游戏，获取官方<span>启程赠礼</span></aside>
+                        </div>
+                        <div class="line"></div>
+                    </div>
+                    <div class="main">
+                        <div class="gift-before" v-show="!gift.status">
+                            <div class="edit-txt">{{gift.tips}}</div>
+                            <div class="edit-gift">数据金X30，光纤轴突X2，优秀战斗记录X2，通用银X5000 </div>
+                            <div class="edit-tips">注意： <br> 1. 启程赠礼获取时间：7月18日~10月19日，礼包码有效期自开服起90天内<br> 2. 每个手机号只能获得一个礼包码，同类礼包码每个账号限用一次 <br> 3. 礼包码兑换方式：进入游戏-设置-其他设置-点击前往兑换，输入礼包码-点击确定 <br> 4. 各渠道【启程赠礼】礼包码互斥，仅能选择一个渠道进行礼包码兑换</div>
+                            <div class="form">
+                                <dl>
+                                    <dt>请输入手机号：</dt>
+                                    <dd><label class="ff-sb">phone number input</label><input type="text" class="text" v-model="gift.phone" oninput="this.value = this.value.replace(/[^0-9.]/g, '').replace(/(\..*?)\..*/g, '$1').replace(/^0[^.]/, '0');" maxlength="11"
+                                            id="gift_phoneNumber"></dd>
+                                </dl>
+                                <dl>
+                                    <dt>请输入验证码：</dt>
+                                    <dd class="code"><label class="ff-sb">Verification code input</label><input class="text" type="text" oninput="this.value = this.value.replace(/[^0-9.]/g, '').replace(/(\..*?)\..*/g, '$1');" maxlength="6" v-model="gift.code" id="gift_phoneCode">                                        <a @click="gift_getPhoneCode" id="gift_codebtn"><i></i><span>发送验证码</span><i></i></a></dd>
+                                </dl>
+                            </div>
+                        </div>
+                        <div v-show="gift.status" class="gift-after">
+                            <div class="edit-txt">
+                                <aside>
+                                    <div class="gift-code">
+                                        恭喜你获得尘白禁区官网启程赠礼，<br>
+                                        <div class="g-c">礼包码为：{{gift.giftCode}}</div>
+                                        <span class="g-copy" :data-clipboard-text="gift.giftCode"><i class="l"></i>复制礼包码<i
+                        class="r"></i></span>
+                                    </div>
+
+                                </aside>
+                                <!-- <aside v-else>{{gift.limitTxt}}</aside> -->
+                                <aside v-if="gift.down_load_status==1">点击下载或者扫描二维码均可下载客户端，可在游戏-设置-其他设置-前往兑换中，输入礼包码兑换赠礼。</aside>
+                                <aside v-if="gift.down_load_status==0">
+                                    公测预下载将于7月19日10:00开启，届时前往官网首页点击下载按钮或扫描二维码均可下载客户端！可在游戏-设置-其他设置-前往兑换中，输入礼包码兑换赠礼。</aside>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="btn-sure" @click="getGiftNow" v-if="!gift.status">确认</div>
+                <div class="btn-sure" @click="closeCDK" v-if="gift.down_load_status==0&&gift.status">确认</div>
+                <div v-if="isDownloadOpen">
+                    <div v-if="gift.down_load_status==1&&gift.status">
+                        <a class="btn-sure" :href="downloadUrl.android" v-if="deviceDownload.android" onclick="tracker.click_gift_phonedownload('安卓')">下载游戏</a>
+                        <a class="btn-sure" :href="downloadUrl.ios" v-if="deviceDownload.ios" onclick="tracker.click_gift_phonedownload('ios')">下载游戏</a>
+                    </div>
+                </div>
+                <div v-if="isPreDownloadOpen">
+                    <div v-if="gift.down_load_status==1&&gift.status">
+                        <a class="btn-sure" :href="preDownloadUrl.andriod" v-if="deviceDownload.android" onclick="tracker.click_gift_phonedownload('安卓')">下载游戏</a>
+                        <a class="btn-sure" :href="preDownloadUrl.appstore" v-if="deviceDownload.ios" onclick="tracker.click_gift_phonedownload('ios')">下载游戏</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- 启程赠礼 end-->
+        <!-- DLC3 -->
+        <div class="popUp-CDK" :class="{show:popUp.dlc}" id="DLC">
+            <div class="tree"></div>
+            <div class="inner">
+                <div class="js-td-card">
+                    <div class="logo-welt"></div>
+                    <a class="close" @click="closeDLC"></a>
+                    <div class="top">
+                        <div class="title">
+                            <aside class="cn">下载游戏，获取官方<span>蔷薇补给</span></aside>
+                        </div>
+                        <div class="line"></div>
+                    </div>
+                    <div class="main">
+                        <div class="gift-before" v-show="!dlc.status">
+                            <div class="edit-txt">{{dlc.tips}}</div>
+                            <div class="edit-gift">
+                                <dl>
+                                    <dd><img src="images/gift-1.png" alt="高级职级认证*2"></dd>
+                                    <dd><img src="images/gift-4.png" alt="通用银X15000"></dd>
+                                </dl>
+                            </div>
+                            <div class="edit-tips">注意： <br> 1. 礼包码获取时间：8月21日10:00~9月18日23:59，兑换有效期自更新后至9月19日23:59 <br> 2. 每个手机号只能获得一个礼包码，同类礼包码每个账号限用一次 <br> 3. 礼包码兑换方式：进入游戏-设置-其他设置-点击前往兑换，输入礼包码-点击确定 <br> 4. 各渠道【蔷薇补给】礼包码互斥，仅能选择一个渠道进行礼包码兑换</div>
+                            <div class="form" v-show="dlc.open_send_code">
+                                <dl>
+                                    <dt>请输入手机号//</dt>
+                                    <dd><label class="ff-sb">phone number input</label><input type="text" class="text" v-model="dlc.phone" oninput="this.value = this.value.replace(/[^0-9.]/g, '').replace(/(\..*?)\..*/g, '$1').replace(/^0[^.]/, '0');" maxlength="11"
+                                            id="dlc_phoneNumber"></dd>
+                                </dl>
+                                <dl>
+                                    <dt>请输入验证码//</dt>
+                                    <dd class="code"><label class="ff-sb">Verification code input</label><input class="text" type="text" oninput="this.value = this.value.replace(/[^0-9.]/g, '').replace(/(\..*?)\..*/g, '$1');" maxlength="6" v-model="dlc.code" id="dlc_phoneCode">                                        <a @click="dlc_getPhoneCode" id="dlc_codebtn"><i></i><span>发送验证码</span><i></i></a></dd>
+                                </dl>
+                            </div>
+                            <div class="edit-txt" v-show="!dlc.open_send_code">蔷薇补给将于8月21日~9月18日开放领取</div>
+                        </div>
+                        <div v-show="dlc.status" class="gift-after">
+                            <div class="edit-txt">
+                                <aside>
+                                    <div class="gift-code">
+                                        恭喜您获得尘白禁区官方蔷薇补给，礼包码为：<br>
+                                        <span class="g-c">{{dlc.giftCode}}</span>
+                                        <span class="g-copy" :data-clipboard-text="dlc.giftCode"><i class="l"></i>【复制礼包码】<i
+                        class="r"></i></span>
+                                    </div>
+                                </aside>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div v-if="!dlc.status">
+                    <div class="btn-sure" @click="getDlcNow" v-if="dlc.open_send_code">确认</div>
+                </div>
+                <div v-if="isDownloadOpen">
+                    <div v-if="dlc.status">
+                        <a class="btn-sure" :href="downloadUrl.android" v-if="deviceDownload.android" onclick="tracker.click_dlc1_download('android')">下载游戏</a>
+                        <a class="btn-sure" :href="downloadUrl.ios" v-if="deviceDownload.ios" onclick="tracker.click_dlc1_download('ios')">下载游戏</a>
+                    </div>
+                </div>
+                <div v-if="isPreDownloadOpen">
+                    <div v-if="dlc.status">
+                        <a class="btn-sure" :href="preDownloadUrl.andriod" v-if="deviceDownload.android" onclick="tracker.click_dlc1_download('android')">下载游戏</a>
+                        <a class="btn-sure" :href="preDownloadUrl.appstore" v-if="deviceDownload.ios" onclick="tracker.click_dlc1_download('ios')">下载游戏</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- DLC3 end-->
+        <div class="popUp-CDK" :class="{show:popUp.dlc3}" id="DLC">
+            <div class="tree"></div>
+            <div class="inner">
+                <div class="js-td-card">
+                    <div class="logo-welt"></div>
+                    <a class="close" @click="closeDLC"></a>
+                    <div class="top">
+                        <div class="title">
+                            <aside class="cn">下载游戏，获取官方<span>假日福利补给</span></aside>
+                        </div>
+                        <div class="line"></div>
+                    </div>
+                    <div class="main">
+                        <div class="gift-before" v-show="!dlc3.status">
+                            <div class="edit-txt">{{dlc3.tips}}</div>
+                            <div class="edit-gift">
+                                <dl>
+                                    <dd><img src="images/gift-5.png" alt="优秀战斗记录*2"></dd>
+                                    <dd><img src="images/gift-4.png" alt="通用银X15000"></dd>
+                                </dl>
+                            </div>
+                            <div class="edit-tips">注意： <br> 1. 礼包码获取时间：9月25日10:00~10月23日23:59，兑换有效期自更新后至10月24日23:59<br> 2. 每个手机号只能获得一个礼包码，同类礼包码每个账号限用一次<br> 3. 礼包码兑换方式：进入游戏-设置-其他设置-点击前往兑换，输入礼包码-点击确定<br> 4. 各渠道【假日福利补给】礼包码互斥，仅能选择一个渠道进行礼包码兑换</div>
+                            <div class="form" v-show="dlc3.open_send_code">
+                                <dl>
+                                    <dt>请输入手机号//</dt>
+                                    <dd><label class="ff-sb">phone number input</label><input type="text" class="text" v-model="dlc3.phone" oninput="this.value = this.value.replace(/[^0-9.]/g, '').replace(/(\..*?)\..*/g, '$1').replace(/^0[^.]/, '0');" maxlength="11"
+                                            id="dlc3_phoneNumber"></dd>
+                                </dl>
+                                <dl>
+                                    <dt>请输入验证码//</dt>
+                                    <dd class="code"><label class="ff-sb">Verification code input</label><input class="text" type="text" oninput="this.value = this.value.replace(/[^0-9.]/g, '').replace(/(\..*?)\..*/g, '$1');" maxlength="6" v-model="dlc3.code" id="dlc3_phoneCode">                                        <a @click="dlc3_getPhoneCode" id="dlc3_codebtn"><i></i><span>发送验证码</span><i></i></a></dd>
+                                </dl>
+                            </div>
+                            <div class="edit-txt" v-show="!dlc3.open_send_code">假日福利补给将于9月25日~10月23日开放领取</div>
+                        </div>
+                        <div v-show="dlc3.status" class="gift-after">
+                            <div class="edit-txt">
+                                <aside>
+                                    <div class="gift-code">
+                                        恭喜您获得尘白禁区官方假日福利补给，礼包码为：<br>
+                                        <span class="g-c">{{dlc3.giftCode}}</span>
+                                        <span class="g-copy" :data-clipboard-text="dlc3.giftCode"><i class="l"></i>【复制礼包码】<i
+                        class="r"></i></span>
+                                    </div>
+                                </aside>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div v-if="!dlc3.status">
+                    <div class="btn-sure" @click="getDlc3Now" v-if="dlc3.open_send_code">确认</div>
+                </div>
+                <div v-if="isDownloadOpen">
+                    <div v-if="dlc3.status">
+                        <a class="btn-sure" :href="downloadUrl.android" v-if="deviceDownload.android" onclick="tracker.click_dlc1_download('android')">下载游戏</a>
+                        <a class="btn-sure" :href="downloadUrl.ios" v-if="deviceDownload.ios" onclick="tracker.click_dlc1_download('ios')">下载游戏</a>
+                    </div>
+                </div>
+                <div v-if="isPreDownloadOpen">
+                    <div v-if="dlc3.status">
+                        <a class="btn-sure" :href="preDownloadUrl.andriod" v-if="deviceDownload.android" onclick="tracker.click_dlc1_download('android')">下载游戏</a>
+                        <a class="btn-sure" :href="preDownloadUrl.appstore" v-if="deviceDownload.ios" onclick="tracker.click_dlc1_download('ios')">下载游戏</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- 立即预约 -->
+        <div class="popUp-Booking" :class="{show:popUp.booking}" id="Booking">
+            <div class="tree"></div>
+            <div class="inner">
+                <div class="js-td-card">
+                    <a class="close" @click="closeBooking"></a>
+                    <div class="top">
+                        <div class="title">
+                            <aside class="cn">预约信息录入</aside>
+                            <aside class="en ff-sb">Yggdrasil</aside>
+                        </div>
+                        <div class="line"></div>
+                    </div>
+                    <div class="main">
+                        <div class="booking-before" v-if="!booking.status">
+                            <div class="tab">
+                                <aside><span>select</span>请选择预约平台：</aside>
+                                <ul class="ul">
+                                    <li @click="selectPlatform(1)" :class="{on:booking.selectId==1}"><i></i><span>iOS</span><i></i></li>
+                                    <li @click="selectPlatform(2)" :class="{on:booking.selectId==2}"><i></i><span>安卓</span><i></i></li>
+                                    <li @click="selectPlatform(3)" :class="{on:booking.selectId==3}"><i></i><span>PC</span><i></i></li>
+                                </ul>
+                            </div>
+                            <div class="form">
+                                <dl>
+                                    <dt>请输入手机号：</dt>
+                                    <dd><label class="ff-sb">phone number input</label><input type="text" class="text" v-model="booking.form.phone" oninput="this.value = this.value.replace(/[^0-9.]/g, '').replace(/(\..*?)\..*/g, '$1').replace(/^0[^.]/, '0');"
+                                            maxlength="11" id="phoneNumber"></dd>
+                                </dl>
+                                <dl>
+                                    <dt>请输入验证码：</dt>
+                                    <dd class="code"><label class="ff-sb">Verification code input</label><input class="text" type="text" oninput="this.value = this.value.replace(/[^0-9.]/g, '').replace(/(\..*?)\..*/g, '$1');" maxlength="6" v-model="booking.form.code"
+                                            id="phoneCode"> <a @click="getPhoneCode" id="codebtn"><i></i><span>发送验证码</span><i></i></a></dd>
+                                </dl>
+                            </div>
+                        </div>
+                        <div v-else class="booking-after">
+                            <div class="sucess-tit">预约成功<i></i></div>
+                            <div class="tips"><span>[欢迎加入海姆达尔部队]</span></div>
+                            <div class="share">
+                                <a :href="commonInfo.weibo" target="_blank" class="wb" onclick="tracker.click_share('微博')"></a>
+                                <a :href="commonInfo.taptap" target="_blank" class="tap" onclick="tracker.click_share('TapTap')"></a>
+                                <a :href="commonInfo.qq" target="_blank" class="qq" onclick="tracker.click_share('QQ')"></a>
+                                <a :href="commonInfo.bilibili" target="_blank" class="bili" onclick="tracker.click_share('bilibili')"></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="logo-welt"></div>
+                </div>
+                <div class="btn-sure" @click="BookNow" v-if="!booking.status">立即预约</div>
+            </div>
+
+        </div>
+        <!-- 立即预约 end-->
+        <!-- 适龄提示说明 -->
+        <!-- <transition name="fadeScale"> </transition> -->
+        <div class="age-tip-popup" v-if="ageDesc">
+            <div class="age-tip-desc">
+                <div class="inner">
+                    <a class="close" @click="ageDesc=false"></a>
+                    <div class="title">
+                        <div class="w-tit ff-sb">YGGDRASIL</div>
+                        <b>适龄提示说明</b>
+                        <div class="line"></div>
+                    </div>
+                    <div class="swiper swiper-container info-main">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                1) 本游戏是一款第三人称射击类游戏，适用于年满16周岁及以上的用户，建议未成年人在家长监护下进行游戏。
+                                <p>
+                                    2)游戏所有玩法内容、故事背景、世界观均基于架空设计，不涉及任何真实和现实事件，不基于任何现实元素改编。玩家在故事中将扮演一名企业分析员，与拥有特殊能力的人员进入因灾难封闭的城市，执行救援任务，处理各种争端，调查各种事件。
+                                </p>
+                                <p>3) 本游戏中有用户实名认证系统，认证为未成年人的用户将接受以下管理：
+                                    <br>游戏中部分玩法和道具需要付费。未满8周岁的用户不能付费；8周岁以上未满16周岁的未成年人用户，单次充值金额不得超过50元人民币，每月充值金额累计不得超过200元人民币；16周岁以上的未成年人用户，单次充值金额不得超过100元人民币，每月充值金额累计不得超过400元人民币。未实名账号不得进行游戏体验，未成年人仅可在周五、周六、周日和法定节假日每日20时至21时进行游戏。
+                                </p>
+                                <p>4) 游戏鼓励玩家在充分理解玩法设计，制订养成规划和思考策略的基础上，根据自身情况合理挑战游戏关卡，以起到适度娱乐、益智健脑、劳逸结合的作用。</p>
+                            </div>
+                        </div>
+                        <div class="scrollbar"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- 适龄提示说明 end-->
+        <!-- 更多情报 -->
+        <div class="popUp-newsList" :class="{show:popUp.listShow}">
+            <div class="popup-title"><b>更多情报</b>
+                <div class="span"><span>news</span></div>
+                <div class="ani-div">
+                    <span class="line">
+            <div class="after"></div>
+          </span>
+                    <div class="pafter"></div>
+                    <span class="point"></span>
+                </div>
+            </div>
+            <div class="exit" @click="closepopUp('listShow')"><b>BACK</b></div>
+            <div class="welt"></div>
+            <div class="inner">
+                <div class="news-label">
+                    <ul class="ul">
+                        <li @click="changPopUpData(0)" :class="{'on':popUpCategoryNum==0}">最新<span class="ff-csb">New</span></li>
+                        <li @click="changPopUpData(1)" :class="{'on':popUpCategoryNum==1}">新闻<span class="ff-csb">News</span></li>
+                        <li @click="changPopUpData(2)" :class="{'on':popUpCategoryNum==2}">公告<span class="ff-csb">Notice</span></li>
+                        <li @click="changPopUpData(3)" :class="{'on':popUpCategoryNum==3}">活动<span class="ff-csb">Activity</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="news-list show">
+                    <div class="no-data" v-if="popUp.list.length==0">
+                        暂无内容，敬请期待
+                    </div>
+                    <ul class="ul" v-else>
+                        <li v-for="item,index in popUp.list" :key="index">
+                            <a @click="openNews(item.id,item.catid,item.title)" class="ytable fixed" :class="{ orange:item.catid == 7130,yellow:item.catid == 7131,blue:item.catid == 7132 }">
+                                <div class="cell-mid date">
+                                    <time class="ff-csb">
+                    <span class="s-1">{{formatMonth(item.inputtime)}}</span>
+                    <span class="s-2 ff-sb">{{formatDate(item.inputtime)}}</span>
+                    <span class="s-1">{{formatFullYear(item.inputtime)}}</span>
+                  </time>
+                                </div>
+                                <div class="cell-mid">
+                                    <div class="txt">
+                                        <h3 class="dots-1">{{item.title}}</h3>
+                                        <p class="dot">{{item.description}}</p>
+                                        <span class="more"><span v-if="item.catid == 7130">公告</span><span v-if="item.catid == 7131">活动</span><span v-if="item.catid == 7132">新闻</span></span>
+                                    </div>
+                                </div>
+                            </a>
+                        </li>
+                        </dl>
+                </div>
+                <div class="pages" v-if="this.popUpCategoryNum>0">
+                    <a class="p_prev" @click="pageChange(page.pagenum-1)" v-if="Math.ceil(page.pagetotal/page.pagesize)>=1">上一页</a><span><a @click="pageChange(index+1)"
+              :class="index+1 == page.pagenum ?'a_cur' : ''"
+              v-for="(item,index) in Math.ceil(page.pagetotal/page.pagesize)" :key="index">{{index+1}}</a></span><a class="p_next" @click="pageChange(page.pagenum+1)" v-if="Math.ceil(page.pagetotal/page.pagesize)>=1">下一页</a>
+                </div>
+            </div>
+        </div>
+        <!-- 更多情报 end-->
+        <!-- 壁纸-->
+        <div class="popUp-wallpaper " :class="{show:popUp.wallpaper}">
+            <div class="popup-title"><b>壁纸</b>
+                <div class="span"><span>WALLPAPER</span></div>
+                <div class="ani-div">
+                    <span class="line">
+            <div class="after"></div>
+          </span>
+                    <div class="pafter"></div>
+                    <span class="point"></span>
+                </div>
+            </div>
+            <div class="exit" @click="closepopUp('wallpaper')"><b>BACK</b></div>
+            <div class="welt"></div>
+            <div class="layer bg"></div>
+            <div class="inner">
+                <div class="girds">
+                    <ul class="ul clearfix">
+                        <li v-for="item,index in moments.wallpaper" :key="index">
+                            <div class="pic">
+                                <img :src="item.thumb">
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <!-- 壁纸 end-->
+        <!-- PV -->
+        <div class="popUp-PV" :class="{show:popUp.pv}">
+            <div class="welt"></div>
+            <div class="exit" @click="closepopUp('pv')"><b>BACK</b></div>
+            <div class="popup-title"><b>PV</b>
+                <div class="span"><span>PROMOTION VIDED</span></div>
+                <div class="ani-div">
+                    <span class="line">
+            <div class="after"></div>
+          </span>
+                    <div class="pafter"></div>
+                    <span class="point"></span>
+                </div>
+            </div>
+            <div class="inner">
+                <div class="sort-title">
+                    <div class="top-title">
+                        <div class="tit"><span class="ff-sb">PV</span>{{moments.video_top.pv_sub_name}}</div>
+                        <div class="name">{{moments.video_top.title}}</div>
+                    </div>
+                    <div class="btn-sort"><span @click="videoTimeSort('sort')" :class="{on:moments.sortid==1}"><a>升序</a></span><span @click="videoTimeSort('asc')" :class="{on:moments.sortid==2}"><a>降序</a></span></div>
+                </div>
+                <div class="list" id="pv-list">
+                    <ol v-if="moments.pv.length!=0">
+                        <div class="pic" id="top-video" :data-link="moments.video_top.pv_video_link" :data-title="moments.video_top.title">
+                            <figure class="Ispic" :style="{backgroundImage: 'url('+moments.video_top.pv_mobile_unfoldpage+')'}">
+                            </figure>
+                        </div>
+                        <time><span class="ff-bf2">{{formatUpdate(moments.video_top.updatetime)}}</span></time>
+                    </ol>
+                    <div class="list-inside">
+                        <div class="tit-name">
+                            <div class="cn">PV清单</div>
+                            <div class="en">video list</div>
+                        </div>
+                        <div class="swiper swiper-container">
+                            <ul class="ul swiper-wrapper" v-if="moments.pv.length!=0">
+                                <li v-for="item,index in moments.pv" :key="index" class="swiper-slide">
+                                    <div class="li-inside" :data-link="item.pv_video_link" :data-title="item.title" :data-img="item.pv_mobile_unfoldpage" :data-subname="item.pv_sub_name" :data-time="item.updatetime">
+                                        <div class="pic">
+                                            <figure class="Ispic" :style="{backgroundImage: 'url('+item.pv_mobilecover+')'}"></figure>
+                                        </div>
+                                        <div class="txt">
+                                            <aside class="num"><span>{{item.pv_num}}</span>-{{item.title}}</aside>
+                                            <time>{{formatUpdate(item.updatetime)}}</time>
+                                        </div>
+                                    </div>
+                                </li>
+                            </ul>
+                            <div v-else>暂无内容，敬请期待</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- PV end-->
+        <!-- 音乐 -->
+        <div class="popUp-music" :class="{show:popUp.music}">
+            <div class="welt"></div>
+            <div class="exit" @click="closepopUp('music')"><b>BACK</b></div>
+            <div class="open-list" :class="{'active':moments.musicListOpen}" @click="openMusicList"><span>LIST</span></div>
+            <div class="popup-title"><b>音乐</b>
+                <div class="ani-div">
+                    <span class="line">
+            <div class="after"></div>
+          </span>
+                    <div class="pafter"></div>
+                    <span class="point"></span>
+                </div>
+            </div>
+            <div class="inner" :class="{'list_show':moments.musicListOpen}">
+                <!-- Player -->
+                <div id="pic-playlist" class="swiper swiper-container">
+                    <div id="list" class="swiper-wrapper">
+                        <div class="swiper-slide" v-for="item,index in moments.music" :key="index">
+                            <div class="cover"><img :src="item.music_mobile_thumb" class="block load-pic"></div>
+                        </div>
+                    </div>
+                    <div class="current">
+                        <i class="kuang"></i>
+                    </div>
+                </div>
+                <!-- Player end -->
+                <div class="track-title">
+                    <img v-if="moments.music[0]!=undefined" :src="moments.music[0].music_mobile_thumb" id="track_img">
+                    <span id="track" v-if="moments.music[0]!=undefined">{{moments.music[0].title}}</span>
+                </div>
+                <!-- Playlist -->
+                <div class="list-player">
+                    <div class="tit-name">
+                        <div class="cn">音乐清单</div>
+                        <div class="en">video list</div>
+                    </div>
+                    <div id="playlist">
+                        <ul id="list_ul"></ul>
+                    </div>
+                </div>
+                <!-- Playlist  end-->
+                <div class="music-player">
+                    <div class="music-box" id="musicBox">
+                        <div class="progress-bar">
+                            <div id="bar"></div>
+                            <div id="progressMusic">
+                                <div id="waveform"><canvas id="wave"></canvas></div>
+                            </div>
+                            <span class="cur" id="cur"></span>
+                        </div>
+                        <div class="time-area">
+                            <div id="timer" class="time ff-bf2">0:00</div>
+                            <div id="duration" class="time ff-bf2">0:00</div>
+                        </div>
+                        <!-- Controls -->
+                        <div class="controls">
+                            <span id="prevBtn"></span>
+                            <div class="btn">
+                                <div id="loading"><span id="waveform_loading"><i v-for="item in 5"></i></span></div>
+                                <div id="playPause">
+                                    <span id="playBtn"></span>
+                                    <span id="pauseBtn"></span>
+                                </div>
+                            </div>
+                            <span id="nextBtn"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- 音乐 end-->
+        <!-- 漫画 -->
+        <div class="popUp-cartoon" :class="{show:popUp.cartoon}">
+            <div class="popup-title">
+                <b>漫画</b>
+                <div class="open-list" @click="openCatalog"><span>LIST</span></div>
+                <div class="ani-div">
+                    <span class="line">
+            <div class="after"></div>
+          </span>
+                    <div class="pafter"></div>
+                    <span class="point"></span>
+                </div>
+            </div>
+            <div class="welt"></div>
+            <div class="exit" @click="closepopUp('cartoon')"><b>BACK</b></div>
+            <div class="inner">
+                <div class="flipster flipster-cartoon">
+                    <ul class="ul">
+                        <li v-for="item,index in moments.cartoon.list" :key="index" :id="'flipster-'+index" :data-flip-category='index'>
+                            <div class="main">
+                                <div class="pic" :data-id="index + 1" :data-kinds="item.title" :data-img="item.cartoon_description">
+                                    <div class="kuang">
+                                        <div class="welt-tit"><i></i><span>cartoon</span><i></i></div>
+                                    </div>
+                                    <div class="view">
+                                        <div class="btn">
+                                            <span class="l">
+                        <i class="line-t"></i>
+                        <i class="jiao"><i class="jiao-1"></i><i class="jiao-2"></i><i class="h"></i></i>
+                        <i class="line-b"></i>
+                      </span>
+                                            <span class="r">
+                        <i class="line-t"></i>
+                        <i class="jiao"><i class="jiao-1"></i><i class="jiao-2"></i><i class="h"></i></i>
+                        <i class="line-b"></i>
+                      </span>
+                                        </div>
+                                    </div>
+                                    <img class="load-pic" :src="item.thumb">
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="cartoonSwiper-txt">
+                    <div class="swiper swiper-no-swiping swiper-container">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide" v-for="item,index in moments.cartoon.list" :key="index">
+                                <div class="txt">
+                                    <div class="before"></div>
+                                    <div class="inside">
+                                        <h3 class="name">{{item.description}}</h3>
+                                        <aside><span>cartoon</span></aside>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="page ff-csb">
+                        PAGE<i class="ff-sb">{{moments.cartoon.activeNum}}</i><i class="ff-sb"> / {{moments.cartoon.list.length}}</i>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- 漫画 end-->
+        <!-- 漫画列表 -->
+        <div class="popUp-cartoonList" :class="{show:popUp.cartoonList}">
+            <div class="layer" @click="closepopUp('cartoonList')"></div>
+            <div class="open-list" @click="openCatalog"><span>LIST</span></div>
+            <div class="list">
+                <dl>
+                    <dd v-for="item,index in moments.cartoon.list" :key="index" :class="{active:catalog.activeIndex==(index + 1)}" :data-kinds="item.description">
+                        <aside class="dot" @click="changeCatalog((index + 1),item.title,item.cartoon_description)">
+                            {{item.description}}
+                        </aside>
+                        <time>更新时间：{{formatUpdate(item.updatetime)}}</time>
+                    </dd>
+                </dl>
+                <div class="time-sort">
+                    <aside><span @click="timeSort('sort')" :class="{on:moments.cartoon.sortid==1}">正序</span><span @click="timeSort('asc')" :class="{on:moments.cartoon.sortid==2}">倒序</span></aside>
+                </div>
+                <div class="page"><span class="ff-csb">PAGE</span><span class="ff-sb"><i>{{catalog.activeIndex}}</i> / <i>{{moments.cartoon.list.length}}</i></span></div>
+            </div>
+        </div>
+        <!-- 漫画列表 end -->
+        <!-- 漫画详情 -->
+        <div class="popUp-cartoonInfo" :class="{show:popUp.cartoonInfo}">
+            <div class="popup-title">
+                <b>漫画</b>
+                <div class="open-list" @click="openCatalog"><span>LIST</span></div>
+                <div class="ani-div">
+                    <span class="line">
+            <div class="after"></div>
+          </span>
+                    <div class="pafter"></div>
+                    <span class="point"></span>
+                </div>
+            </div>
+            <div class="welt"></div>
+            <div class="exit" @click="closepopUp('cartoonInfo')"><b>BACK</b></div>
+            <div class="inner">
+                <div class="content">
+                    <img :src="moments.cartoon.info.img" class="block load-pic">
+                </div>
+                <div class="change-btn"><a @click="catalogPageBtn('prev')" class="prev">上一话</a><a @click="catalogPageBtn('next')" class="next">下一话</a>
+                </div>
+            </div>
+        </div>
+        <!-- 漫画详情 end-->
+    </div>
+    <div class="wapDirection">
+        为了您的浏览体验达到最佳，请保持竖屏浏览！
+    </div>
+    <script src="https://dl.pvp.xoyo.com/bundle.min.js" crossorigin="anonymous"></script>
+    <script src="js/plug-in/howler/howler.core.js"></script>
+    <script src="js/plug-in/sine-waves.js"></script>
+    <script src="js/m-app.js"></script>
+</body>
+
+</html>
