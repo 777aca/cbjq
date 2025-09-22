@@ -1,0 +1,545 @@
+3renkv.png
+	size: 4096, 4096
+	filter: Linear, Linear
+	pma: true
+	scale: 0.35
+C_bizi_new
+	bounds: 3500, 1964, 19, 23
+C_ceyanjian_L_new
+	bounds: 3430, 1010, 6, 15
+	offsets: 0, 0, 8, 15
+	rotate: 90
+C_gaoguang_L_new
+	bounds: 2324, 381, 6, 4
+C_gaoguang_R_new
+	bounds: 1937, 378, 7, 4
+C_meimai_L_new
+	bounds: 3500, 1989, 26, 19
+	rotate: 90
+C_meimao_R_new
+	bounds: 3104, 2651, 42, 7
+	rotate: 90
+C_shangyanjian_L_new
+	bounds: 3430, 1213, 27, 20
+	rotate: 90
+C_tongkong_L_new
+	bounds: 1490, 2031, 12, 20
+	rotate: 90
+C_xiayanjian_L_new
+	bounds: 3491, 2410, 18, 14
+	rotate: 90
+C_xiayanjian_R_new
+	bounds: 2898, 1542, 43, 17
+	offsets: 0, 0, 43, 20
+C_yanbai_R_new
+	bounds: 1661, 41, 30, 19
+C_yanbai_l_new
+	bounds: 4076, 1882, 18, 23
+C_yanpi_yinying_R_new
+	bounds: 2758, 959, 51, 22
+C_yanzhu_R_new
+	bounds: 4076, 1862, 18, 18
+C_zui_new
+	bounds: 3826, 2563, 23, 13
+	rotate: 90
+a_fadai3
+	bounds: 2840, 409, 81, 240
+	rotate: 90
+a_qiang1
+	bounds: 1907, 48, 256, 95
+	offsets: 0, 0, 256, 99
+	rotate: 90
+a_qiang2
+	bounds: 2202, 381, 530, 120
+	rotate: 90
+a_quizhi1
+	bounds: 2754, 418, 539, 84
+	rotate: 90
+a_quizhi2
+	bounds: 2413, 2305, 698, 307
+a_quizhi3
+	bounds: 2795, 191, 195, 103
+	offsets: 0, 5, 195, 108
+a_quizhi4
+	bounds: 3166, 1010, 262, 230
+	offsets: 0, 87, 262, 317
+a_quizhi5
+	bounds: 3857, 3536, 237, 558
+	offsets: 53, 0, 290, 558
+a_quizhi6
+	bounds: 2984, 3368, 226, 68
+	rotate: 90
+a_quizhi7
+	bounds: 2593, 2614, 752, 509
+	rotate: 90
+a_shengti
+	bounds: 2, 1512, 1084, 676
+a_to
+	bounds: 3189, 2062, 341, 316
+	offsets: 0, 0, 351, 316
+	rotate: 90
+a_todai1
+	bounds: 1088, 1594, 594, 143
+	rotate: 90
+a_todai2
+	bounds: 4051, 2722, 22, 337
+a_tofa1
+	bounds: 2717, 12, 57, 139
+a_tofa10
+	bounds: 2776, 8, 180, 38
+a_tofa11
+	bounds: 3564, 316, 84, 181
+	offsets: 0, 0, 86, 181
+a_tofa12
+	bounds: 2297, 959, 305, 459
+	offsets: 30, 0, 335, 459
+	rotate: 90
+a_tofa13
+	bounds: 3177, 616, 392, 112
+	offsets: 0, 5, 392, 117
+	rotate: 90
+a_tofa14
+	bounds: 2315, 136, 243, 61
+	rotate: 90
+a_tofa15
+	bounds: 2779, 1266, 274, 273
+	rotate: 90
+a_tofa2
+	bounds: 3054, 1242, 396, 156
+a_tofa3
+	bounds: 2315, 1542, 581, 168
+a_tofa4
+	bounds: 1735, 913, 560, 282
+a_tofa5
+	bounds: 1247, 38, 694, 261
+	rotate: 90
+a_tofa6
+	bounds: 3420, 484, 162, 36
+	rotate: 90
+a_tofa7
+	bounds: 3901, 743, 193, 90
+a_tofa8
+	bounds: 1665, 306, 303, 70
+	offsets: 6, 14, 309, 84
+a_tofa9
+	bounds: 3793, 760, 270, 106
+	rotate: 90
+a_tx1
+	bounds: 3067, 3495, 599, 788
+	rotate: 90
+a_tx2
+	bounds: 3429, 655, 148, 353
+a_tx3
+	bounds: 1889, 3596, 498, 1176
+	rotate: 90
+a_tx4
+	bounds: 2, 19, 474, 400
+a_yifu1
+	bounds: 1510, 41, 293, 149
+	rotate: 90
+a_yifu2
+	bounds: 3430, 1018, 288, 107
+a_yifu3
+	bounds: 3579, 596, 156, 78
+	offsets: 18, 0, 174, 78
+a_youmeimao
+	bounds: 573, 249, 68, 9
+	rotate: 90
+a_youshangyanjiemao
+	bounds: 2056, 5, 29, 51
+	rotate: 90
+a_youshangyanpi
+	bounds: 3969, 3496, 38, 47
+	offsets: 0, 1, 38, 48
+	rotate: 90
+a_yousuo
+	bounds: 2414, 2, 111, 195
+	offsets: 2, 0, 113, 195
+a_yousuo2
+	bounds: 2315, 1799, 101, 66
+	rotate: 90
+a_youtui
+	bounds: 1678, 1642, 635, 258
+a_youxiaobi
+	bounds: 2141, 2, 125, 271
+	rotate: 90
+a_youxiayanpi
+	bounds: 3122, 243, 42, 42
+a_youyanbai
+	bounds: 3425, 1551, 48, 39
+a_youyanguang
+	bounds: 2525, 379, 6, 6
+a_youyanzhu
+	bounds: 3054, 3470, 48, 23
+a_zuodabi
+	bounds: 3134, 1728, 385, 231
+a_zuodatui
+	bounds: 3532, 2630, 307, 863
+	offsets: 0, 30, 307, 893
+a_zuomeimao
+	bounds: 573, 181, 9, 66
+	offsets: 0, 0, 15, 68
+a_zuoshanyanpi
+	bounds: 3881, 2439, 38, 120
+	offsets: 0, 0, 51, 120
+a_zuoso
+	bounds: 2413, 2039, 264, 774
+	rotate: 90
+a_zuoxiaotui
+	bounds: 2401, 1797, 731, 240
+a_zuoxiayanpi
+	bounds: 1352, 9, 27, 112
+	rotate: 90
+a_zuoyanbai
+	bounds: 3113, 2314, 47, 89
+a_zuoyanguang
+	bounds: 2584, 2803, 9, 7
+	rotate: 90
+a_zuoyanjiemao
+	bounds: 1247, 2, 34, 103
+	offsets: 0, 3, 39, 106
+	rotate: 90
+a_zuoyanzhu
+	bounds: 3491, 2642, 51, 39
+	rotate: 90
+b_bizhi
+	bounds: 1843, 2759, 45, 53
+b_fadai1
+	bounds: 3082, 236, 262, 38
+	rotate: 90
+b_lingdai
+	bounds: 1510, 2, 37, 191
+	offsets: 0, 0, 44, 191
+	rotate: 90
+b_lingdai2
+	bounds: 3702, 676, 60, 44
+b_qiang
+	bounds: 2315, 1712, 685, 83
+	offsets: 0, 4, 685, 87
+b_quidai1
+	bounds: 4051, 3061, 36, 473
+b_quidai2
+	bounds: 1937, 384, 42, 262
+	rotate: 90
+b_quizhi1
+	bounds: 3750, 2015, 176, 413
+b_quizhi2
+	bounds: 2758, 983, 273, 281
+b_shengti
+	bounds: 1432, 919, 686, 301
+	rotate: 90
+b_shiping1
+	bounds: 3793, 722, 102, 36
+b_shiping2
+	bounds: 3857, 3495, 39, 110
+	offsets: 0, 0, 41, 110
+	rotate: 90
+b_shiping3
+	bounds: 549, 319, 100, 33
+	rotate: 90
+b_shiping4
+	bounds: 2216, 1542, 75, 29
+	offsets: 1, 0, 76, 39
+	rotate: 90
+b_to
+	bounds: 3727, 1032, 205, 173
+	offsets: 2, 0, 207, 173
+	rotate: 90
+b_tofa1
+	bounds: 4039, 1849, 171, 35
+	rotate: 90
+b_tofa10
+	bounds: 2562, 379, 189, 79
+b_tofa11
+	bounds: 3291, 648, 136, 360
+b_tofa12
+	bounds: 3911, 1533, 126, 480
+b_tofa13
+	bounds: 2324, 387, 236, 86
+b_tofa14
+	bounds: 3728, 1239, 202, 181
+	rotate: 90
+b_tofa15
+	bounds: 2776, 48, 182, 85
+b_tofa16
+	bounds: 3715, 1443, 194, 103
+b_tofa2
+	bounds: 2795, 135, 203, 54
+b_tofa3
+	bounds: 1843, 3404, 154, 44
+	rotate: 90
+b_tofa4
+	bounds: 3190, 247, 192, 42
+b_tofa5
+	bounds: 4039, 1619, 49, 108
+b_tofa6
+	bounds: 1176, 634, 98, 69
+	offsets: 0, 0, 98, 70
+	rotate: 90
+b_tofa7
+	bounds: 4039, 1729, 118, 36
+	rotate: 90
+b_tofa8
+	bounds: 3928, 2022, 158, 51
+b_tofa9
+	bounds: 1432, 740, 177, 54
+	rotate: 90
+b_tx1
+	bounds: 1735, 1197, 479, 443
+b_tx2
+	bounds: 3113, 2405, 376, 288
+b_tx3
+	bounds: 1665, 378, 270, 533
+b_youdabi
+	bounds: 2527, 153, 266, 91
+b_youdatui
+	bounds: 3740, 1548, 169, 465
+	offsets: 0, 24, 169, 489
+b_youjiemao
+	bounds: 4076, 1935, 18, 29
+b_youmaimao
+	bounds: 1665, 913, 4, 28
+	rotate: 90
+b_youshangyanpi
+	bounds: 1843, 3373, 27, 29
+b_yousuo
+	bounds: 1678, 1902, 166, 141
+b_youxiaobi
+	bounds: 3702, 722, 294, 89
+	rotate: 90
+b_youxiayanpi
+	bounds: 4076, 1907, 18, 26
+b_youyanbai
+	bounds: 3002, 1712, 32, 28
+	offsets: 0, 0, 44, 28
+b_youyanguang
+	bounds: 1432, 734, 4, 5
+	rotate: 90
+b_youyanzhu
+	bounds: 1846, 1902, 29, 15
+b_zuodabi
+	bounds: 3189, 1961, 309, 99
+	offsets: 0, 3, 309, 109
+b_zuodatui
+	bounds: 3521, 1551, 217, 464
+b_zuojiemao
+	bounds: 4076, 1966, 18, 54
+b_zuomeimao
+	bounds: 1233, 2139, 4, 49
+b_zuoshangyanpi
+	bounds: 2378, 129, 27, 68
+b_zuoxiaobi
+	bounds: 2992, 192, 215, 88
+	offsets: 17, 0, 232, 88
+	rotate: 90
+b_zuoxiaotui
+	bounds: 1510, 336, 581, 153
+	offsets: 0, 9, 581, 162
+	rotate: 90
+b_zuoxiayanpi
+	bounds: 3502, 1664, 17, 62
+b_zuoyanbai
+	bounds: 3475, 1554, 36, 44
+	rotate: 90
+b_zuoyanguang
+	bounds: 3720, 1120, 5, 5
+b_zuoyanzhu
+	bounds: 1678, 1607, 33, 23
+	rotate: 90
+bg_tx1
+	bounds: 3276, 291, 97, 191
+c_fadai1
+	bounds: 478, 25, 394, 69
+	rotate: 90
+c_qiang
+	bounds: 1176, 734, 254, 858
+	offsets: 2, 0, 256, 858
+c_quizhi1
+	bounds: 2004, 36, 346, 135
+	rotate: 90
+c_quizhi2
+	bounds: 1846, 1919, 124, 37
+	offsets: 0, 4, 124, 41
+	rotate: 90
+c_quizhi4
+	bounds: 3901, 835, 193, 142
+c_shangyanjian_R_new
+	bounds: 2, 2, 44, 15
+c_shengti
+	bounds: 3507, 2017, 411, 241
+	offsets: 0, 6, 411, 247
+	rotate: 90
+c_to
+	bounds: 3177, 504, 116, 110
+c_tofa1
+	bounds: 3134, 1979, 58, 36
+	rotate: 90
+c_tofa10
+	bounds: 4051, 2691, 43, 29
+c_tofa2
+	bounds: 1907, 2, 147, 32
+c_tofa3
+	bounds: 549, 137, 180, 22
+	rotate: 90
+c_tofa4
+	bounds: 3375, 291, 191, 87
+	rotate: 90
+c_tofa5
+	bounds: 3500, 2027, 33, 5
+	rotate: 90
+c_tofa6
+	bounds: 3295, 484, 162, 123
+	rotate: 90
+c_tofa7
+	bounds: 478, 2, 101, 21
+c_tofa8
+	bounds: 2527, 16, 188, 135
+c_tofa9
+	bounds: 2216, 1619, 97, 21
+c_tokui1
+	bounds: 3650, 256, 103, 110
+c_tokui2
+	bounds: 3458, 499, 154, 108
+	rotate: 90
+c_youdatui
+	bounds: 3579, 740, 276, 121
+	rotate: 90
+c_youjiao
+	bounds: 3568, 529, 65, 185
+	rotate: 90
+c_yousodabi
+	bounds: 3122, 287, 66, 211
+c_yousuozhi
+	bounds: 3826, 2588, 13, 40
+c_youxiaotui
+	bounds: 3190, 291, 84, 211
+c_yuosodabi1
+	bounds: 2216, 1214, 69, 50
+c_zuodabi
+	bounds: 3826, 2434, 125, 53
+	rotate: 90
+c_zuodatui
+	bounds: 3911, 1230, 301, 111
+	rotate: 90
+c_zuojiao
+	bounds: 3897, 679, 187, 62
+c_zuosuo
+	bounds: 3579, 676, 62, 121
+	rotate: 90
+c_zuoxiaobi
+	bounds: 3002, 1742, 53, 128
+	offsets: 0, 0, 53, 132
+	rotate: 90
+c_zuoxiaotui
+	bounds: 4024, 1249, 282, 69
+	rotate: 90
+lizi_1
+	bounds: 3902, 979, 249, 157
+	rotate: 90
+qiangjing1
+	bounds: 2, 3560, 1885, 534
+shito1
+	bounds: 1239, 2031, 849, 249
+	rotate: 90
+shixiang_1
+	bounds: 2, 2882, 1489, 676
+	offsets: 0, 0, 1531, 676
+shixiang_10
+	bounds: 1490, 2045, 398, 702
+shixiang_11
+	bounds: 3104, 2695, 798, 426
+	rotate: 90
+shixiang_2
+	bounds: 1937, 428, 263, 483
+shixiang_3
+	bounds: 2898, 1592, 118, 154
+	rotate: 90
+shixiang_4
+	bounds: 3650, 368, 103, 159
+shixiang_5
+	bounds: 3464, 318, 179, 98
+	rotate: 90
+shixiang_6
+	bounds: 3054, 1592, 446, 134
+shixiang_7
+	bounds: 3452, 1127, 273, 121
+shixiang_8
+	bounds: 3425, 1412, 137, 288
+	rotate: 90
+shixiang_9
+	bounds: 1703, 10, 50, 202
+	rotate: 90
+shixiang_bozhi
+	bounds: 2141, 129, 250, 172
+	rotate: 90
+shixiang_fangzhi1
+	bounds: 2216, 1266, 274, 561
+	rotate: 90
+shixiang_fangzhi2
+	bounds: 1890, 2212, 521, 600
+shixiang_fangzhi3
+	bounds: 1233, 1607, 422, 443
+	rotate: 90
+shixiang_fangzhi4
+	bounds: 3928, 2075, 130, 484
+shixiang_lian
+	bounds: 1661, 62, 244, 242
+shixiang_shengti
+	bounds: 2, 421, 580, 1089
+shixiang_to1
+	bounds: 1890, 1902, 509, 308
+shixiang_tofa1
+	bounds: 2525, 246, 131, 259
+	rotate: 90
+shixiang_tofa2
+	bounds: 3054, 1400, 190, 369
+	offsets: 0, 0, 196, 369
+	rotate: 90
+shixiang_tofa3
+	bounds: 2898, 1561, 29, 152
+	rotate: 90
+shixiang_tofa4
+	bounds: 1088, 1539, 53, 81
+	rotate: 90
+shixiang_tofa5
+	bounds: 3491, 2430, 198, 333
+	offsets: 0, 25, 198, 358
+	rotate: 90
+shixiang_tofa6
+	bounds: 1493, 2749, 348, 809
+shixiang_tofa7
+	bounds: 3841, 2561, 208, 932
+shixiang_tofa8
+	bounds: 1889, 3368, 226, 1093
+	rotate: 90
+shixiang_tx1
+	bounds: 584, 2, 661, 625
+shixiang_tx2
+	bounds: 2378, 199, 145, 186
+shixiang_youdabi
+	bounds: 2324, 475, 239, 482
+shixiang_youdatui2
+	bounds: 584, 629, 590, 881
+shixiang_youxiaobi
+	bounds: 2565, 460, 187, 497
+shixiang_zuodabi
+	bounds: 3022, 500, 481, 153
+	rotate: 90
+shixiang_zuodatui
+	bounds: 1843, 2814, 552, 748
+	rotate: 90
+shixiang_zuosuo
+	bounds: 3452, 1250, 274, 160
+shixiang_zuoxiaobi
+	bounds: 2840, 492, 489, 180
+	rotate: 90
+toubu_faguang
+	bounds: 2247, 1559, 60, 58
+tx24
+	bounds: 2, 2190, 1235, 690
+xiongkou_guangxiao
+	bounds: 3033, 983, 131, 257
+yan_7
+	bounds: 2413, 2628, 169, 184
+yan_8
+	bounds: 2786, 296, 204, 111

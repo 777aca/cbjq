@@ -1,0 +1,54 @@
+@charset "UTF-8";
+@font-face {
+    font-family: 'SnowBreak';
+    src: url('SnowBreak.ttf') format("truetype");
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'MFJingHei-Regular';
+    src: url('MFJingHei-Regular.woff') format("woff");
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'BlamorFont02';
+    src: url('BlamorFont02.ttf') format("truetype");
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'alibaba';
+    font-weight: normal;
+    src: url('AlibabaPuHuiTi/Regular.woff') format('woff');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'alibaba';
+    font-weight: 500;
+    src: url('AlibabaPuHuiTi/Medium.woff') format('woff');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'alibaba';
+    font-weight: 700;
+    src: url('AlibabaPuHuiTi/Bold.woff') format('woff');
+    font-display: swap;
+}
+
+.ff-sb {
+    font-family: 'SnowBreak';
+    letter-spacing: 1px;
+}
+
+.ff-csb {
+    font-family: 'SnowBreak';
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+.ff-bf2 {
+    font-family: 'BlamorFont02';
+}

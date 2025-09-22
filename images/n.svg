@@ -1,0 +1,9 @@
+<svg 
+ xmlns="http://www.w3.org/2000/svg"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ width="39px" height="5px">
+<path fill-rule="evenodd"  fill="rgb(255, 255, 255)"
+ d="M3.390,1.439 C3.907,2.276 3.641,3.376 2.796,3.895 C1.951,4.415 0.847,4.159 0.331,3.322 C-0.186,2.485 0.081,1.385 0.925,0.865 C1.769,0.345 2.873,0.602 3.390,1.439 Z"/>
+<path fill-rule="evenodd"  stroke="rgb(255, 255, 255)" stroke-width="1px" stroke-dasharray="4, 2" stroke-linecap="butt" stroke-linejoin="miter" fill="none"
+ d="M7.441,2.086 L37.844,1.245 "/>
+</svg>
